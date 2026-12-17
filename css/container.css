@@ -107,7 +107,8 @@
     }
     /* Скрываем изображения */
     .form-and-content svg,
-    .form-and-content img {
+    .form-and-content img,
+    .content-and-svg {
         display: none;
     }
 
@@ -134,7 +135,8 @@
     }
     /* Скрываем изображения */
     .form-and-content svg,
-    .form-and-content img {
+    .form-and-content img,
+    .content-and-svg {
         display: none;
     }
 
