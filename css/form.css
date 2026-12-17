@@ -1,0 +1,389 @@
+.form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 600px;
+    gap: 40px;
+    padding: 40px;
+    background-color: var(--color-blue);
+    color: var(--color-white);
+    border-radius: 20px;
+}
+
+/* Контейнер поля */
+.field {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+}
+
+/* Подпись */
+label {
+    font-family: 'Inter', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: var(--color-white);
+}
+
+/* Стандартное поле */
+input {
+    width: 100%;
+    height: 44px;
+    padding: 0 16px;
+
+    box-sizing: border-box;
+
+    background-color: var(--color-white);
+    border-radius: 20px;
+
+    outline: none;
+}
+
+input:focus {
+    border: 2px;
+    border: 2px solid var(--color-orange);
+}
+
+.download-field {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: fit-content;
+    background-color: var(--color-white);
+    gap: 16px;
+     border-radius: 20px;
+     padding: 40px;
+}
+
+.download-field h5 {
+    color: var(--color-blue);
+}
+
+.download-field p {
+    font-family: var(--font);
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--color-black);
+}
+
+/* Контейнер поиска */
+.search-field {
+    display: flex;
+    align-items: center;
+
+    width: 100%;
+    height: 44px;
+
+    padding: 0 16px;
+    box-sizing: border-box;
+
+    background-color: var(--color-white);
+    border: 1px solid var(--color-blue);
+    border-radius: 20px;
+}
+
+/* Поле поиска */
+.search-field input {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+
+    padding: 0;
+    border: none;
+    outline: none;
+
+    color: var(--color-blue);
+}
+
+/* Иконка */
+.search-field img {
+    width: 22px;
+    height: 22px;
+    cursor: pointer;
+}
+
+.custom-select {
+    position: relative;
+    width: 100%;
+}
+
+.custom-select__input {
+    width: 100%;
+    height: 46px;
+    padding: 0 42px 0 16px;
+
+    box-sizing: border-box;
+
+    background: var(--color-white);
+    border: 1px solid var(--color-blue);
+    border-radius: 20px;
+
+    color: var(--color-blue);
+    cursor: text;
+}
+
+.custom-select__input:focus {
+    border-color: var(--color-orange);
+}
+
+/* Стрелка */
+.custom-select__arrow {
+    position: absolute;
+    top: 17px;
+    right: 18px;
+
+    width: 9px;
+    height: 9px;
+
+    border-right: 2px solid var(--color-blue);
+    border-bottom: 2px solid var(--color-blue);
+
+    transform: rotate(45deg);
+    pointer-events: none;
+    transition: transform 0.2s;
+}
+
+/* Выпадающий список */
+.custom-select__dropdown {
+    display: none;
+
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+
+    width: 100%;
+    max-height: 200px;
+    overflow-y: auto;
+
+    box-sizing: border-box;
+
+    background: var(--color-white);
+    border: 1px solid var(--color-blue);
+    border-radius: 14px;
+
+    z-index: 100;
+}
+
+/* Открытый список */
+.custom-select.open .custom-select__dropdown {
+    display: block;
+}
+
+.custom-select.open .custom-select__arrow {
+    transform: rotate(225deg);
+}
+
+/* Элемент списка */
+.custom-select__option {
+    padding: 12px 16px;
+
+    color: var(--color-blue);
+    font-size: 16px;
+
+    cursor: pointer;
+}
+
+.custom-select__option:hover {
+    background-color: #E8E9F5;
+}
+
+/* Если ничего не найдено */
+.custom-select__empty {
+    padding: 12px 16px;
+    color: #777;
+}
+
+/* Контейнер кнопок */
+.form-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+
+.list-fields {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 28px;
+}
+
+.custom-select__empty {
+    padding: 12px 16px;
+    font-size: 14px;
+    color: #777;
+}
+
+/* СПИСОК ЗАПЧАСТЕЙ */
+
+.parts-list {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 28px;
+}
+
+/* Одна группа: категория + запчасть */
+
+.part-group {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 28px;
+}
+
+/* Кнопка добавления */
+
+.add-part {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0;
+    background: none;
+    border: none;
+    cursor: pointer;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 24px;
+    color: var(--color-white);
+}
+
+.add-part__icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 24px;
+    height: 24px;
+    box-sizing: border-box;
+
+    background: var(--color-white);
+    border: 1px solid var(--color-blue);
+    border-radius: 4px;
+
+    font-size: 22px;
+    color: var(--color-blue);
+}
+
+/* Кнопка удаления дополнительной запчасти */
+
+.remove-part {
+    align-self: flex-start;
+    padding: 0;
+    background: none;
+    border: none;
+    cursor: pointer;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    color: var(--color-white);
+    text-decoration: underline;
+}
+
+.remove-part:hover {
+    color: var(--color-orange);
+}
+
+
+/* ВЫБОР СПОСОБА ПОЛУЧЕНИЯ */
+/* Контейнер чекбоксов */
+
+.delivery-options {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Строка чекбокса */
+
+.checkbox-field {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 24px;
+    color: var(--color-white);
+}
+
+/* Скрываем стандартный чекбокс */
+
+.checkbox-field input {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+}
+
+/* Квадрат чекбокса */
+
+.checkbox-custom {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    box-sizing: border-box;
+
+    background-color: var(--color-white);
+    border: 1px solid var(--color-blue);
+    border-radius: 4px;
+}
+
+/* Галочка */
+
+.checkbox-custom svg {
+    width: 18px;
+    height: 18px;
+    opacity: 0;
+}
+
+/* Показываем галочку при выборе */
+
+.checkbox-field input:checked + .checkbox-custom svg {
+    opacity: 1;
+}
+
+/* Фокус с клавиатуры */
+
+.checkbox-field input:focus-visible + .checkbox-custom {
+    outline: 2px solid var(--color-orange);
+    outline-offset: 3px;
+}
+
+/* БЛОК ПОЛЕЙ ДОСТАВКИ */
+
+.delivery-fields {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 28px;
+}
+
+/* Скрытие блока */
+
+.delivery-fields[hidden] {
+    display: none;
+}
+
+/* Примечание о стоимости */
+
+.delivery-note {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 17px;
+    color: var(--color-white);
+}

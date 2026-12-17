@@ -1,0 +1,61 @@
+/*ПЕРЕМЕННЫЕ*/
+:root {
+    --font: 'Inter', sans-serif;
+
+    --color-black: #0B0B0D;
+    --color-white: #FFFFFF;
+    --color-blue: #00074E;
+    --color-orange: #E85900;
+}
+
+
+/* Логотип */
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 100%;
+    height: auto;
+}
+
+/*СТАНДАРТНЫЕ СТИЛИ*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font);
+    background-color: var(--color-white);
+}
+
+/*КАРТИНКИ*/
+img {
+    max-width: 100%;
+    height: fit-content;
+    display: block;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+/* ПОЛЯ ВВОДА */
+input,
+textarea {
+    outline: none;
+    width: 100%;
+}
+
+/*ФОРМЫ*/
+
