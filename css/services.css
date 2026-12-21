@@ -46,3 +46,22 @@
 .str span:last-child {
     text-align: right;
 }
+
+@media (max-width: 768px) {
+
+    .price-card {
+        padding: 24px 16px;
+    }
+       .price-card .table > .str:first-child {
+        display: none;
+    }
+
+    .str {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .str span:last-child {
+        text-align: left;
+    }
+}

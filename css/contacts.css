@@ -11,6 +11,13 @@
     gap: 24px;
 }
 
+.contacts-map iframe {
+    display: block;
+    width: 100%;
+    border-radius: 20px;
+    flex-shrink: 0;
+}
+
 .adress {
     display: flex;
     align-items: center;
@@ -38,6 +45,20 @@
 
 .adress:hover img {
     transform: translateY(-3px) scale(1.1);
+}
+
+.socialnetw-item {
+    position: relative;
+    display: inline-flex;
+}
+
+.socialnetw-asterisk {
+    position: absolute;
+    top: -15px;
+    right: -16px;
+    font-size: 24px;
+    color: var(--color-blue);
+    font-weight: 800;
 }
 
 .tel-mail-socialnetw {
@@ -90,4 +111,41 @@
 
 .socialnetw-list img:active {
     transform: scale(0.95);
+}
+
+/* МОБИЛЬНАЯ ВЕРСИЯ КОНТАКТОВ */
+@media (max-width: 868px) {
+
+    .contacts {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .contacts > .section {
+        max-width: 100% !important;
+        width: 100%;
+    }
+
+    .contacts-map {
+        width: 100%;
+        gap: 20px;
+    }
+
+    /* Адрес */
+    .adress {
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .adress a {
+        font-size: 16px !important;
+    }
+
+    /* Карта */
+    .contacts-map iframe {
+        width: 100%;
+        height: 350px;
+        flex-shrink: 0;
+    }
+
 }
